@@ -2,7 +2,7 @@ import requests
 from datetime import datetime
 
 def get_aqi(city):
-    api_key = "effae881649ee27e4303717ec929181a982b6fed"    # keep your actual token
+    api_key = "effae881649ee27e4303717ec929181a982b6fed" # keep your actual token
     url = f"https://api.waqi.info/feed/{city}/?token={api_key}"
     
     response = requests.get(url)
